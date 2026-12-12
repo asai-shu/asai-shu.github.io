@@ -36,7 +36,8 @@ button { background: #2563eb; color: #fff; border: 0; }
     <p id="err" class="muted"></p>
   </form>
 </main>
-<script src="https://cdn.jsdelivr.net/npm/@supabase/supabase-js@2.45.4/dist/umd/supabase.js"></script>
+<!-- supabase-js 2.45.4 を自分のサイトに置いて読む（外部の配信サイトが乗っ取られても、ログイン情報を盗むスクリプトを混ぜられないように） -->
+<script src="supabase.js"></script>
 <script>
 // 読み込んだページの中の変数（sb など）とぶつからないよう、全体を関数で包む
 (() => {
